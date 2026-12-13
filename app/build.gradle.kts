@@ -30,7 +30,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "dev.armbat.pestest"
+        applicationId = "dev.armbat.pesv4"
         minSdk = 31
         targetSdk = 36
         versionCode = 8
