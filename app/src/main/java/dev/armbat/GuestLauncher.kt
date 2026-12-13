@@ -2315,8 +2315,7 @@ class GuestLauncher(private val host: Activity) {
         field(
             activity,
             "mWindowManager",
-            guestWindowManager(session.screen.display.display)
-                ?: window.windowManager,
+            window.windowManager,
         )
         field(activity, "mWindow", window)
         window.callback = activity
