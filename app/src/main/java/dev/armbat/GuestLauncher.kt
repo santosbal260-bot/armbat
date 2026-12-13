@@ -534,10 +534,10 @@ class GuestLauncher(private val host: Activity) {
             // activity's own, and reports the guest's display to the guest. See
             // GuestWindowHandler for why it used to be a delegating class and
             // why that stopped working.
-            android.content.Context.WINDOW_SERVICE -> guestWindowManager ?: super.getSystemService(name)
-            android.content.Context.TELEPHONY_SERVICE -> guestTelephony ?: super.getSystemService(name)
-            else -> super.getSystemService(name)
-        }
+                    android.content.Context.WINDOW_SERVICE -> super.getSystemService(name)
+        android.content.Context.TELEPHONY_SERVICE -> guestTelephony ?: super.getSystemService(name)
+        else -> super.getSystemService(name)
+    }
 
         override fun getAssets() = guestResources.assets
 
