@@ -28,7 +28,7 @@ public:
         // which marks that access site for the callback path and recompiles it,
         // so a miss costs one fault and every later access goes through the
         // container's checks again.
-        bool fastmem = true;
+        bool fastmem = false;
         // Guest-visible architecture: ARMv7-A covers the armeabi-v7a target.
         bool enable_vfp = true;
         // Cycle counting keeps guest time, but it costs host calls per block.
